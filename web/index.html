@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wi Mundo Digital — Marketing, estrategia y contenido</title>
+  <meta name="description" content="Abriste tu negocio porque eres bueno en lo tuyo. Nosotros nos ocupamos del marketing, la estrategia, el contenido y la publicidad.">
+  <link rel="icon" href="assets/logo-dark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Wi Mundo Digital — inicio">
+    <img src="assets/logo-w.png" alt="Wi Mundo Digital" width="694" height="423">
+  </a>
+  <nav class="nav__links" aria-label="Principal">
+    <a href="#nosotros">Nosotros</a>
+    <a href="#trabajos">Trabajos</a>
+    <a href="#resenas">Reseñas</a>
+    <a href="#servicios">Servicios</a>
+  </nav>
+  <!-- TODO: reemplazar por el número real de WhatsApp -->
+  <div class="nav__right">
+    <a class="btn btn--acid" href="https://wa.me/000000000" target="_blank" rel="noopener">Hablemos</a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Menú celular -->
+<div class="mmenu" id="mobileMenu" hidden>
+  <nav aria-label="Menú">
+    <a href="#nosotros"><small>01</small>Nosotros</a>
+    <a href="#trabajos"><small>02</small>Trabajos</a>
+    <a href="#resenas"><small>03</small>Reseñas</a>
+    <a href="#servicios"><small>04</small>Servicios</a>
+  </nav>
+  <a class="btn btn--acid btn--big" href="https://wa.me/000000000" target="_blank" rel="noopener">Hablemos por WhatsApp →</a>
+</div>
+
+<main id="top">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" aria-label="Inicio">
+  <!--
+    Clips de fondo: hay un video horizontal para web y uno vertical para celular.
+    main.js elige cuál cargar según la pantalla. Colocá los archivos en assets/videos/.
+  -->
+  <video class="hero__video" muted loop playsinline autoplay preload="metadata"
+         data-src-desktop="assets/videos/hero-horizontal.mp4"
+         data-src-mobile="assets/videos/hero-vertical.mp4"></video>
+  <div class="hero__placeholder" aria-hidden="true"></div>
+  <div class="hero__shade" aria-hidden="true"></div>
+
+  <div class="hero__content" id="heroContent">
+    <p class="eyebrow">Wi Mundo Digital · agencia</p>
+    <h1 class="hero__title">
+      <span class="line">Abriste tu negocio porque eres bueno en lo tuyo.</span>
+      <span class="line line--q">¿En qué momento te tocó <span class="nowrap">ser bueno en</span><br><span class="rotator" aria-live="polite"><span class="rotator__word">todo</span></span>?</span>
+    </h1>
+    <div class="hero__cta">
+      <a class="btn btn--acid" href="#trabajos">Ver trabajos →</a>
+      <a class="btn btn--ghost" href="#servicios">Cómo te ayudamos</a>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#nosotros" aria-label="Seguir bajando">↓</a>
+</section>
+
+<!-- ============ CINTA (se mueve con el scroll, en ambos sentidos) ============ -->
+<div class="band" aria-hidden="true">
+  <div class="band__row band__row--acid"><span>Marketing ✦ Estrategia ✦ Ventas ✦ Contenido ✦ Publicidad ✦ Marketing ✦ Estrategia ✦ Ventas ✦ Contenido ✦ Publicidad ✦ Marketing ✦ Estrategia ✦ Ventas ✦ Contenido ✦ Publicidad ✦</span></div>
+  <div class="band__row band__row--dark"><span>Vos ocupate de lo tuyo ✦ Del resto, nosotros ✦ Vos ocupate de lo tuyo ✦ Del resto, nosotros ✦ Vos ocupate de lo tuyo ✦ Del resto, nosotros ✦</span></div>
+</div>
+
+<!-- ============ 2. NOSOTROS ============ -->
+<section class="about" id="nosotros">
+  <div class="about__grid">
+    <figure class="about__photo" data-anim="clip">
+      <!-- TODO: foto profesional → assets/fotos/flopy-ale.jpg -->
+      <div class="photo-ph" data-img="assets/fotos/flopy-ale.jpg">
+        <span>Foto profesional<br>Flopy &amp; Ale</span>
+      </div>
+      <figcaption class="about__names">
+        <span><b>Flopy</b> <i>Cofundadora</i></span>
+        <span><b>Ale</b> <i>Cofundador</i></span>
+      </figcaption>
+    </figure>
+
+    <div class="about__text">
+      <p class="eyebrow eyebrow--dark" data-anim="fade">Quiénes somos</p>
+      <p class="scrub" data-anim="light">Sabemos lo que cuesta poner en manos de otros algo tan tuyo. En tu lugar, también querríamos sentir que del otro lado hay personas a las que realmente les importa lo que pase con nuestro negocio.</p>
+      <p class="about__twist" data-anim="twist">Eso sí, tenemos <em>defectos…</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. VIDEO PRESENTACIÓN ============ -->
+<section class="meet" id="conocenos">
+  <h2 class="meet__title" data-anim="words">Conocé a <em>Flopy</em> y <em>Ale</em></h2>
+  <div class="meet__player" data-anim="grow" data-video="assets/videos/conoce-flopy-y-ale.mp4">
+    <!-- TODO: video de presentación → assets/videos/conoce-flopy-y-ale.mp4 -->
+    <button class="play" aria-label="Reproducir video de presentación"><span>▶</span></button>
+    <span class="meet__label">Video · Conocé a Flopy y Ale</span>
+  </div>
+</section>
+
+<!-- ============ 4. TRABAJOS (espiral) ============ -->
+<section class="works" id="trabajos">
+  <div class="works__sticky">
+    <header class="works__head">
+      <p class="eyebrow">Nuestros trabajos</p>
+      <h2 data-anim="words">Un poco de lo que <em>hacemos</em>.</h2>
+      <div class="works__filters" role="tablist" aria-label="Filtrar trabajos">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Todo</button>
+        <button class="chip" data-filter="cine" role="tab" aria-selected="false">Videos cinemáticos</button>
+        <button class="chip" data-filter="reel" role="tab" aria-selected="false">Reels para redes</button>
+        <button class="chip" data-filter="post" role="tab" aria-selected="false">Posteos</button>
+      </div>
+    </header>
+    <div class="spiral" id="spiral" aria-live="polite"></div>
+    <p class="works__hint">Bajá para girar la espiral · tocá una pieza para verla</p>
+  </div>
+</section>
+
+<!-- ============ 5. RESEÑAS ============ -->
+<section class="reviews" id="resenas">
+  <header class="reviews__head">
+    <p class="eyebrow eyebrow--dark" data-anim="fade">Reseñas de clientes</p>
+    <h2 data-anim="words">¿Qué dicen de <em>nosotros</em>?</h2>
+    <p class="lead" data-anim="fade">Elegí la historia que más se parece a la tuya y dale play.</p>
+  </header>
+  <div class="reviews__list" id="reviews"></div>
+</section>
+
+<!-- ============ 6. SERVICIOS ============ -->
+<section class="services" id="servicios">
+  <header class="services__head">
+    <p class="eyebrow" data-anim="fade">Servicios</p>
+    <h2 data-anim="words">Cómo te <em>ayudamos</em></h2>
+  </header>
+  <ol class="services__list" id="services"></ol>
+</section>
+
+<!-- ============ CTA / FOOTER ============ -->
+<footer class="footer">
+  <h2 class="footer__cta" data-anim="words">Vos ocupate de lo tuyo.<br><em>Del resto, nosotros.</em></h2>
+  <a class="btn btn--acid btn--big" data-anim="fade" href="https://wa.me/000000000" target="_blank" rel="noopener">Hablemos por WhatsApp →</a>
+  <div class="footer__bottom">
+    <img src="assets/logo-w.png" alt="Wi Mundo Digital" width="694" height="423">
+    <span>© <span id="year"></span> Wi Mundo Digital</span>
+    <a href="#top">Volver arriba ↑</a>
+  </div>
+</footer>
+</main>
+
+<!-- Visor de videos / posteos -->
+<dialog class="lightbox" id="lightbox" aria-label="Visor">
+  <button class="lightbox__close" aria-label="Cerrar">✕</button>
+  <div class="lightbox__body" id="lightboxBody"></div>
+</dialog>
+
+<script src="main.js"></script>
+</body>
+</html>
